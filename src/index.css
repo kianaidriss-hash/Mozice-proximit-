@@ -1,0 +1,272 @@
+/* stylelint-disable */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design system Mozice — palette émeraude / encre, surfaces claires.
+   Toutes les couleurs sont exprimées en HSL. */
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    --background: 210 28.6% 97.3%;
+    --foreground: 222.2 47.4% 11.2%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 47.4% 11.2%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 47.4% 11.2%;
+
+    --primary: 159.7 83.8% 33.9%;
+    --primary-foreground: 0 0% 100%;
+    --primary-strong: 159.8 84.1% 27.1%;
+
+    --secondary: 210 30.8% 94.9%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 30.8% 94.9%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 30.8% 94.9%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 72.2% 50.6%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 159.7 83.8% 33.9%;
+    --warning: 32.1 94.6% 43.7%;
+    --info: 217.2 91.2% 59.8%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 159.7 83.8% 33.9%;
+
+    --chart-1: 159.7 83.8% 33.9%;
+    --chart-2: 222.2 47.4% 11.2%;
+    --chart-3: 159.8 84.1% 27.1%;
+    --chart-4: 32.1 94.6% 43.7%;
+    --chart-5: 215.4 16.3% 46.9%;
+
+    --sidebar-background: 222.2 47.4% 11.2%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 159.7 83.8% 33.9%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222.2 40% 17%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 222.2 35% 20%;
+    --sidebar-ring: 159.7 83.8% 33.9%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(159.7 83.8% 33.9%), hsl(159.8 84.1% 27.1%));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(210 28.6% 97.3%));
+    --gradient-background: linear-gradient(180deg, hsl(210 28.6% 97.3%), hsl(210 30.8% 94.9%));
+    --shadow-card: 0 1px 2px 0 hsl(222.2 47.4% 11.2% / 0.04), 0 1px 3px 0 hsl(222.2 47.4% 11.2% / 0.06);
+    --shadow-hover: 0 4px 12px -2px hsl(222.2 47.4% 11.2% / 0.1), 0 2px 6px -2px hsl(222.2 47.4% 11.2% / 0.06);
+  }
+
+  .dark {
+    --background: 222.2 47.4% 8%;
+    --foreground: 210 40% 96%;
+    --card: 222.2 45% 11%;
+    --card-foreground: 210 40% 96%;
+    --popover: 222.2 45% 11%;
+    --popover-foreground: 210 40% 96%;
+
+    --primary: 159 70% 42%;
+    --primary-foreground: 222.2 47.4% 8%;
+    --primary-strong: 159 72% 36%;
+
+    --secondary: 222.2 35% 17%;
+    --secondary-foreground: 210 40% 96%;
+    --muted: 222.2 35% 17%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 222.2 35% 17%;
+    --accent-foreground: 210 40% 96%;
+
+    --destructive: 0 62.8% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 159 70% 42%;
+    --warning: 32 90% 50%;
+    --info: 217 85% 62%;
+
+    --border: 222.2 30% 20%;
+    --input: 222.2 30% 20%;
+    --ring: 159 70% 42%;
+
+    --chart-1: 159 70% 42%;
+    --chart-2: 210 40% 96%;
+    --chart-3: 159 72% 36%;
+    --chart-4: 32 90% 50%;
+    --chart-5: 215 20.2% 65.1%;
+
+    --sidebar-background: 222.2 47.4% 6%;
+    --sidebar-foreground: 210 40% 96%;
+    --sidebar-primary: 159 70% 42%;
+    --sidebar-primary-foreground: 222.2 47.4% 8%;
+    --sidebar-accent: 222.2 35% 14%;
+    --sidebar-accent-foreground: 210 40% 96%;
+    --sidebar-border: 222.2 30% 16%;
+    --sidebar-ring: 159 70% 42%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(159 70% 42%), hsl(159 72% 36%));
+    --gradient-card: linear-gradient(180deg, hsl(222.2 45% 11%), hsl(222.2 47.4% 8%));
+    --gradient-background: linear-gradient(180deg, hsl(222.2 47.4% 8%), hsl(222.2 47.4% 6%));
+    --shadow-card: 0 1px 2px 0 hsl(0 0% 0% / 0.3);
+    --shadow-hover: 0 4px 12px -2px hsl(0 0% 0% / 0.4);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Plus Jakarta Sans', 'Inter', ui-sans-serif, system-ui, sans-serif;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
+}
+
+@layer utilities {
+  .font-heading {
+    font-family: 'Plus Jakarta Sans', 'Inter', ui-sans-serif, system-ui, sans-serif;
+  }
+
+  /* Filet de grille discret utilisé sur les bannières encre. */
+  .grid-lines {
+    background-image:
+      linear-gradient(to right, hsl(var(--sidebar-foreground) / 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, hsl(var(--sidebar-foreground) / 0.06) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Icônes Soft 3D                                                      */
+/* ------------------------------------------------------------------ */
+.soft-icon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 32%;
+  background-image: linear-gradient(150deg, hsl(var(--soft-from)) 0%, hsl(var(--soft-to)) 100%);
+  box-shadow:
+    inset 0 1px 0 0 hsl(0 0% 100% / 0.75),
+    inset 0 -3px 8px 0 hsl(var(--soft-shadow) / 0.35),
+    0 8px 18px -6px hsl(var(--soft-shadow) / 0.5),
+    0 2px 4px -1px hsl(var(--soft-shadow) / 0.28);
+  color: hsl(var(--soft-ink));
+  isolation: isolate;
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.soft-icon::before {
+  content: '';
+  position: absolute;
+  inset: 7% 7% 46% 7%;
+  border-radius: 45% 45% 55% 55%;
+  background-image: linear-gradient(180deg, hsl(0 0% 100% / 0.6), hsl(0 0% 100% / 0));
+  pointer-events: none;
+}
+
+.soft-icon > svg {
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 1px 1px hsl(var(--soft-shadow) / 0.45));
+}
+
+.soft-icon--primary {
+  --soft-from: 159 72% 58%;
+  --soft-to: 160 84% 32%;
+  --soft-ink: 0 0% 100%;
+  --soft-shadow: 161 84% 20%;
+}
+
+.soft-icon--amber {
+  --soft-from: 40 97% 66%;
+  --soft-to: 27 90% 47%;
+  --soft-ink: 0 0% 100%;
+  --soft-shadow: 26 82% 28%;
+}
+
+.soft-icon--sky {
+  --soft-from: 198 93% 68%;
+  --soft-to: 205 86% 44%;
+  --soft-ink: 0 0% 100%;
+  --soft-shadow: 208 80% 26%;
+}
+
+.soft-icon--violet {
+  --soft-from: 262 88% 76%;
+  --soft-to: 258 68% 52%;
+  --soft-ink: 0 0% 100%;
+  --soft-shadow: 258 60% 30%;
+}
+
+.soft-icon--rose {
+  --soft-from: 350 92% 74%;
+  --soft-to: 344 74% 50%;
+  --soft-ink: 0 0% 100%;
+  --soft-shadow: 344 66% 30%;
+}
+
+.soft-icon--slate {
+  --soft-from: 214 26% 74%;
+  --soft-to: 218 32% 44%;
+  --soft-ink: 0 0% 100%;
+  --soft-shadow: 218 34% 24%;
+}
+
+.group:hover .soft-icon,
+.soft-icon:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 1px 0 0 hsl(0 0% 100% / 0.8),
+    inset 0 -3px 8px 0 hsl(var(--soft-shadow) / 0.3),
+    0 12px 22px -8px hsl(var(--soft-shadow) / 0.55),
+    0 3px 6px -1px hsl(var(--soft-shadow) / 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .soft-icon,
+  .group:hover .soft-icon,
+  .soft-icon:hover {
+    transition: none;
+    transform: none;
+  }
+}
+
+/* Garde-fou anti-débordement des libellés dans les boutons et encadrements */
+@layer base {
+  button,
+  [role='button'] {
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+}
