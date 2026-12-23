@@ -36,3 +36,6 @@ history/*.json
 .env
 .env.*
 !.env.example
+
+# Local Supabase CLI metadata
+supabase/.temp/
